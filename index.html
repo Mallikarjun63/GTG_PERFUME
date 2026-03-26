@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="GTG Perfumes - Live your best life with award-winning luxury fragrances. Experience timeless allure backed by modern artistry.">
+  <title>GTG Perfumes - Live Your Best Life</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ============ HEADER ============ -->
+  <header class="header" id="header">
+    <nav class="nav container">
+      <a href="#" class="nav__logo">GTG</a>
+
+      <button class="nav__hamburger" id="navToggle" aria-label="Toggle navigation">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <ul class="nav__menu" id="navMenu">
+        <li><a href="#" class="nav__link">Home</a></li>
+        <li class="nav__dropdown">
+          <a href="#" class="nav__link">Shop <svg width="12" height="8" viewBox="0 0 12 8" fill="none"><path d="M1 1.5L6 6.5L11 1.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        </li>
+        <li><a href="#" class="nav__link">Fragrances</a></li>
+        <li><a href="#" class="nav__link">About Us</a></li>
+        <li><a href="#" class="nav__link">Blog</a></li>
+        <li><a href="#" class="nav__link">Contact</a></li>
+      </ul>
+
+      <div class="nav__actions">
+        <button class="nav__search" aria-label="Search">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+        </button>
+        <a href="#" class="btn btn--primary nav__cta">Shop Now</a>
+      </div>
+    </nav>
+  </header>
+
+  <!-- ============ HERO ============ -->
+  <section class="hero" id="hero">
+    <div class="hero__bg">
+      <img src="https://images.unsplash.com/photo-1615634260167-c8cdede054de?w=1920&q=80" alt="Perfume bottle on green grass" loading="eager" class="hero__bg-img">
+    </div>
+    <div class="hero__content container">
+      <span class="hero__badge">Awarded the best perfume in the world</span>
+      <h1 class="hero__title">Live your best life.</h1>
+      <div class="hero__stats">
+        <div class="hero__stat">
+          <span class="hero__stat-number">10x</span>
+          <span class="hero__stat-label">potence</span>
+        </div>
+        <div class="hero__stat">
+          <span class="hero__stat-number">9</span>
+          <span class="hero__stat-label">ingredients</span>
+        </div>
+        <div class="hero__stat">
+          <span class="hero__stat-number">20K+</span>
+          <span class="hero__stat-label">happy customers</span>
+        </div>
+      </div>
+      <a href="#product" class="btn btn--primary hero__cta">Shop Now</a>
+    </div>
+  </section>
+
+  <!-- ============ PRODUCT SECTION ============ -->
+  <section class="product" id="product">
+    <div class="product__inner container">
+
+      <!-- Gallery -->
+      <div class="product__gallery">
+        <div class="product__main-image-wrapper">
+          <button class="product__arrow product__arrow--left" id="galleryPrev" aria-label="Previous image">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="15 18 9 12 15 6"/></svg>
+          </button>
+          <img src="https://images.unsplash.com/photo-1541643600914-78b084683601?w=800&q=80" alt="GTG Perfume Bottle" class="product__main-image" id="mainImage" loading="lazy">
+          <button class="product__arrow product__arrow--right" id="galleryNext" aria-label="Next image">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg>
+          </button>
+          <div class="product__dots" id="galleryDots">
+            <span class="product__dot active" data-index="0"></span>
+            <span class="product__dot" data-index="1"></span>
+            <span class="product__dot" data-index="2"></span>
+            <span class="product__dot" data-index="3"></span>
+          </div>
+        </div>
+        <div class="product__thumbnails" id="galleryThumbnails">
+          <img src="https://images.unsplash.com/photo-1541643600914-78b084683601?w=200&q=80" alt="Perfume thumbnail 1" class="product__thumb active" data-index="0" loading="lazy">
+          <img src="https://images.unsplash.com/photo-1587017539504-67cfbddac569?w=200&q=80" alt="Perfume thumbnail 2" class="product__thumb" data-index="1" loading="lazy">
+          <img src="https://images.unsplash.com/photo-1592914610354-fd354ea45e48?w=200&q=80" alt="Perfume thumbnail 3" class="product__thumb" data-index="2" loading="lazy">
+          <img src="https://images.unsplash.com/photo-1590736969955-71cc94901144?w=200&q=80" alt="Perfume thumbnail 4" class="product__thumb" data-index="3" loading="lazy">
+        </div>
+        <div class="product__thumbnails" id="galleryThumbnails2">
+          <img src="https://images.unsplash.com/photo-1594035910387-fbd1a485b12e?w=200&q=80" alt="Perfume thumbnail 5" class="product__thumb" data-index="4" loading="lazy">
+          <img src="https://images.unsplash.com/photo-1563170351-be82bc888aa4?w=200&q=80" alt="Perfume thumbnail 6" class="product__thumb" data-index="5" loading="lazy">
+          <img src="https://images.unsplash.com/photo-1523293182086-7651a899d37f?w=200&q=80" alt="Perfume thumbnail 7" class="product__thumb" data-index="6" loading="lazy">
+          <img src="https://images.unsplash.com/photo-1608528577891-eb055944f2e7?w=200&q=80" alt="Perfume thumbnail 8" class="product__thumb" data-index="7" loading="lazy">
+        </div>
+      </div>
+
+      <!-- Details -->
+      <div class="product__details">
+        <h2 class="product__title">GTG Perfumes</h2>
+        <div class="product__rating">
+          <div class="product__stars">
+            <svg width="20" height="20" viewBox="0 0 20 20" fill="#2D6A4F"><polygon points="10,1 12.5,7.3 19.5,7.6 14,12 15.8,19 10,15.4 4.2,19 6,12 0.5,7.6 7.5,7.3"/></svg>
+            <svg width="20" height="20" viewBox="0 0 20 20" fill="#2D6A4F"><polygon points="10,1 12.5,7.3 19.5,7.6 14,12 15.8,19 10,15.4 4.2,19 6,12 0.5,7.6 7.5,7.3"/></svg>
+            <svg width="20" height="20" viewBox="0 0 20 20" fill="#2D6A4F"><polygon points="10,1 12.5,7.3 19.5,7.6 14,12 15.8,19 10,15.4 4.2,19 6,12 0.5,7.6 7.5,7.3"/></svg>
+            <svg width="20" height="20" viewBox="0 0 20 20" fill="#2D6A4F"><polygon points="10,1 12.5,7.3 19.5,7.6 14,12 15.8,19 10,15.4 4.2,19 6,12 0.5,7.6 7.5,7.3"/></svg>
+            <svg width="20" height="20" viewBox="0 0 20 20" fill="#2D6A4F"><polygon points="10,1 12.5,7.3 19.5,7.6 14,12 15.8,19 10,15.4 4.2,19 6,12 0.5,7.6 7.5,7.3"/></svg>
+          </div>
+          <span class="product__rating-text">4.7 (999+ reviews)</span>
+        </div>
+        <p class="product__description">Experience the timeless allure backed by modern artistry, captured in every bottle of our fragrance. Crafted for those who seek to elevate their essence with purpose and sophistication.</p>
+
+        <!-- Subscription Options -->
+        <div class="product__subscriptions">
+
+          <!-- Single Subscription -->
+          <div class="subscription-option" id="singleSub">
+            <div class="subscription-option__banner">Most Popular</div>
+            <div class="subscription-option__header">
+              <label class="subscription-option__label">
+                <input type="radio" name="subscription" value="single" checked class="subscription-option__radio">
+                <span class="subscription-option__radio-custom"></span>
+                <span class="subscription-option__name">Single Subscription</span>
+              </label>
+              <div class="subscription-option__price">
+                <span class="subscription-option__current-price">$99.99</span>
+                <span class="subscription-option__old-price">$146</span>
+              </div>
+            </div>
+            <div class="subscription-option__body" id="singleSubBody">
+              <div class="subscription-option__fragrance-section">
+                <p class="subscription-option__choose-label">Choose a Fragrance</p>
+                <div class="fragrance-options">
+                  <label class="fragrance-card">
+                    <input type="radio" name="fragrance-single" value="original" checked class="fragrance-card__radio">
+                    <span class="fragrance-card__badge">BEST-SELLER</span>
+                    <span class="fragrance-card__radio-dot"></span>
+                    <span class="fragrance-card__name">Original</span>
+                    <img src="https://images.unsplash.com/photo-1541643600914-78b084683601?w=150&q=80" alt="Original fragrance" class="fragrance-card__img" loading="lazy">
+                  </label>
+                  <label class="fragrance-card">
+                    <input type="radio" name="fragrance-single" value="lily" class="fragrance-card__radio">
+                    <span class="fragrance-card__radio-dot"></span>
+                    <span class="fragrance-card__name">Lily</span>
+                    <img src="https://images.unsplash.com/photo-1588405748880-12d1d2a59f75?w=150&q=80" alt="Lily fragrance" class="fragrance-card__img" loading="lazy">
+                  </label>
+                  <label class="fragrance-card">
+                    <input type="radio" name="fragrance-single" value="rose" class="fragrance-card__radio">
+                    <span class="fragrance-card__radio-dot"></span>
+                    <span class="fragrance-card__name">Rose</span>
+                    <img src="https://images.unsplash.com/photo-1587017539504-67cfbddac569?w=150&q=80" alt="Rose fragrance" class="fragrance-card__img" loading="lazy">
+                  </label>
+                </div>
+              </div>
+              <div class="subscription-option__purchase-section">
+                <p class="subscription-option__choose-label">Purchase Type</p>
+                <div class="purchase-options">
+                  <label class="purchase-option">
+                    <input type="radio" name="purchase-single" value="every-30" checked class="purchase-option__radio">
+                    <span class="purchase-option__radio-dot"></span>
+                    <span class="purchase-option__text">Every 30 Days</span>
+                  </label>
+                  <label class="purchase-option">
+                    <input type="radio" name="purchase-single" value="every-60" class="purchase-option__radio">
+                    <span class="purchase-option__radio-dot"></span>
+                    <span class="purchase-option__text">Every 60 Days</span>
+                  </label>
+                  <label class="purchase-option">
+                    <input type="radio" name="purchase-single" value="one-time" class="purchase-option__radio">
+                    <span class="purchase-option__radio-dot"></span>
+                    <span class="purchase-option__text">One Time <strong>(Free)</strong></span>
+                  </label>
+                </div>
+              </div>
+              <ul class="subscription-option__features">
+                <li><svg class="check-icon" width="18" height="18" viewBox="0 0 18 18"><circle cx="9" cy="9" r="9" fill="#2D6A4F"/><path d="M5 9l3 3 5-5" stroke="#fff" stroke-width="2" fill="none"/></svg> 1 Bottle Shipped Monthly</li>
+                <li><svg class="check-icon" width="18" height="18" viewBox="0 0 18 18"><circle cx="9" cy="9" r="9" fill="#2D6A4F"/><path d="M5 9l3 3 5-5" stroke="#fff" stroke-width="2" fill="none"/></svg> <strong>Free</strong> Sampler For Original, Lily And Rose Fragrances</li>
+                <li><svg class="check-icon" width="18" height="18" viewBox="0 0 18 18"><circle cx="9" cy="9" r="9" fill="#2D6A4F"/><path d="M5 9l3 3 5-5" stroke="#fff" stroke-width="2" fill="none"/></svg> <strong>50% OFF Shipping</strong></li>
+                <li><svg class="check-icon" width="18" height="18" viewBox="0 0 18 18"><circle cx="9" cy="9" r="9" fill="#2D6A4F"/><path d="M5 9l3 3 5-5" stroke="#fff" stroke-width="2" fill="none"/></svg> Pause Or Cancel Anytime After 3 Months Minimum</li>
+                <li><svg class="check-icon" width="18" height="18" viewBox="0 0 18 18"><circle cx="9" cy="9" r="9" fill="#2D6A4F"/><path d="M5 9l3 3 5-5" stroke="#fff" stroke-width="2" fill="none"/></svg> 28 Day Money Back Guarantee*</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Double Subscription -->
+          <div class="subscription-option subscription-option--collapsed" id="doubleSub">
+            <div class="subscription-option__header">
+              <label class="subscription-option__label">
+                <input type="radio" name="subscription" value="double" class="subscription-option__radio">
+                <span class="subscription-option__radio-custom"></span>
+                <span class="subscription-option__name">Double Subscription</span>
+              </label>
+              <div class="subscription-option__price">
+                <span class="subscription-option__current-price">$169.99</span>
+                <span class="subscription-option__old-price">$146</span>
+              </div>
+            </div>
+            <div class="subscription-option__body" id="doubleSubBody" style="display:none;">
+              <div class="subscription-option__fragrance-section">
+                <p class="subscription-option__choose-label">Choose Fragrance 1</p>
+                <div class="fragrance-options">
+                  <label class="fragrance-card">
+                    <input type="radio" name="fragrance-double-1" value="original" checked class="fragrance-card__radio">
+                    <span class="fragrance-card__badge">BEST-SELLER</span>
+                    <span class="fragrance-card__radio-dot"></span>
+                    <span class="fragrance-card__name">Original</span>
+                    <img src="https://images.unsplash.com/photo-1541643600914-78b084683601?w=150&q=80" alt="Original fragrance" class="fragrance-card__img" loading="lazy">
+                  </label>
+                  <label class="fragrance-card">
+                    <input type="radio" name="fragrance-double-1" value="lily" class="fragrance-card__radio">
+                    <span class="fragrance-card__radio-dot"></span>
+                    <span class="fragrance-card__name">Lily</span>
+                    <img src="https://images.unsplash.com/photo-1588405748880-12d1d2a59f75?w=150&q=80" alt="Lily fragrance" class="fragrance-card__img" loading="lazy">
+                  </label>
+                  <label class="fragrance-card">
+                    <input type="radio" name="fragrance-double-1" value="rose" class="fragrance-card__radio">
+                    <span class="fragrance-card__radio-dot"></span>
+                    <span class="fragrance-card__name">Rose</span>
+                    <img src="https://images.unsplash.com/photo-1587017539504-67cfbddac569?w=150&q=80" alt="Rose fragrance" class="fragrance-card__img" loading="lazy">
+                  </label>
+                </div>
+              </div>
+              <div class="subscription-option__fragrance-section">
+                <p class="subscription-option__choose-label">Choose Fragrance 2</p>
+                <div class="fragrance-options">
+                  <label class="fragrance-card">
+                    <input type="radio" name="fragrance-double-2" value="original" checked class="fragrance-card__radio">
+                    <span class="fragrance-card__badge">BEST-SELLER</span>
+                    <span class="fragrance-card__radio-dot"></span>
+                    <span class="fragrance-card__name">Original</span>
+                    <img src="https://images.unsplash.com/photo-1541643600914-78b084683601?w=150&q=80" alt="Original fragrance" class="fragrance-card__img" loading="lazy">
+                  </label>
+                  <label class="fragrance-card">
+                    <input type="radio" name="fragrance-double-2" value="lily" class="fragrance-card__radio">
+                    <span class="fragrance-card__radio-dot"></span>
+                    <span class="fragrance-card__name">Lily</span>
+                    <img src="https://images.unsplash.com/photo-1588405748880-12d1d2a59f75?w=150&q=80" alt="Lily fragrance" class="fragrance-card__img" loading="lazy">
+                  </label>
+                  <label class="fragrance-card">
+                    <input type="radio" name="fragrance-double-2" value="rose" class="fragrance-card__radio">
+                    <span class="fragrance-card__radio-dot"></span>
+                    <span class="fragrance-card__name">Rose</span>
+                    <img src="https://images.unsplash.com/photo-1587017539504-67cfbddac569?w=150&q=80" alt="Rose fragrance" class="fragrance-card__img" loading="lazy">
+                  </label>
+                </div>
+              </div>
+              <div class="subscription-option__purchase-section">
+                <p class="subscription-option__choose-label">Purchase Type</p>
+                <div class="purchase-options">
+                  <label class="purchase-option">
+                    <input type="radio" name="purchase-double" value="every-30" checked class="purchase-option__radio">
+                    <span class="purchase-option__radio-dot"></span>
+                    <span class="purchase-option__text">Every 30 Days</span>
+                  </label>
+                  <label class="purchase-option">
+                    <input type="radio" name="purchase-double" value="every-60" class="purchase-option__radio">
+                    <span class="purchase-option__radio-dot"></span>
+                    <span class="purchase-option__text">Every 60 Days</span>
+                  </label>
+                  <label class="purchase-option">
+                    <input type="radio" name="purchase-double" value="one-time" class="purchase-option__radio">
+                    <span class="purchase-option__radio-dot"></span>
+                    <span class="purchase-option__text">One Time <strong>(Free)</strong></span>
+                  </label>
+                </div>
+              </div>
+              <ul class="subscription-option__features">
+                <li><svg class="check-icon" width="18" height="18" viewBox="0 0 18 18"><circle cx="9" cy="9" r="9" fill="#2D6A4F"/><path d="M5 9l3 3 5-5" stroke="#fff" stroke-width="2" fill="none"/></svg> 2 Bottles Shipped Monthly</li>
+                <li><svg class="check-icon" width="18" height="18" viewBox="0 0 18 18"><circle cx="9" cy="9" r="9" fill="#2D6A4F"/><path d="M5 9l3 3 5-5" stroke="#fff" stroke-width="2" fill="none"/></svg> <strong>Free</strong> Sampler For Original, Lily And Rose Fragrances</li>
+                <li><svg class="check-icon" width="18" height="18" viewBox="0 0 18 18"><circle cx="9" cy="9" r="9" fill="#2D6A4F"/><path d="M5 9l3 3 5-5" stroke="#fff" stroke-width="2" fill="none"/></svg> <strong>50% OFF Shipping</strong></li>
+                <li><svg class="check-icon" width="18" height="18" viewBox="0 0 18 18"><circle cx="9" cy="9" r="9" fill="#2D6A4F"/><path d="M5 9l3 3 5-5" stroke="#fff" stroke-width="2" fill="none"/></svg> Pause Or Cancel Anytime After 3 Months Minimum</li>
+                <li><svg class="check-icon" width="18" height="18" viewBox="0 0 18 18"><circle cx="9" cy="9" r="9" fill="#2D6A4F"/><path d="M5 9l3 3 5-5" stroke="#fff" stroke-width="2" fill="none"/></svg> 28 Day Money Back Guarantee*</li>
+              </ul>
+            </div>
+          </div>
+
+        </div>
+
+        <a href="#" class="btn btn--cart" id="addToCartBtn">Add to Cart</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ OUR COLLECTION ============ -->
+  <section class="collection" id="collection">
+    <div class="collection__inner container">
+      <div class="collection__content">
+        <h2 class="collection__title">Our Collection</h2>
+        <div class="collection__accordion">
+          <div class="accordion-item active" id="accordion1">
+            <button class="accordion-item__header">
+              <span>Signature Scents</span>
+              <span class="accordion-item__icon">−</span>
+            </button>
+            <div class="accordion-item__body">
+              <p>Discover our curated line of signature perfumes, designed to leave an unforgettable impression. Each scent is crafted to become your daily companion.</p>
+            </div>
+          </div>
+          <div class="accordion-item" id="accordion2">
+            <button class="accordion-item__header">
+              <span>Exclusive Blends</span>
+              <span class="accordion-item__icon">+</span>
+            </button>
+            <div class="accordion-item__body">
+              <p>Our exclusive blends combine rare ingredients from around the world, creating unique fragrances that stand out from the crowd.</p>
+            </div>
+          </div>
+          <div class="accordion-item" id="accordion3">
+            <button class="accordion-item__header">
+              <span>Seasonal Scents</span>
+              <span class="accordion-item__icon">+</span>
+            </button>
+            <div class="accordion-item__body">
+              <p>Embrace the changing seasons with our limited-edition scents. From warm winter notes to fresh summer aromas, find the perfect fragrance for every moment.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="collection__image">
+        <img src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?w=700&q=80" alt="Woman with perfume and mirror" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ STATS SECTION ============ -->
+  <section class="stats" id="stats">
+    <div class="stats__inner container">
+      <div class="stats__item">
+        <span class="stats__number" data-target="84">0</span>
+        <span class="stats__percent">%</span>
+        <p class="stats__text">Reported a noticeable increase in compliments when wearing GTG fragrances daily.</p>
+      </div>
+      <div class="stats__item">
+        <span class="stats__number" data-target="78">0</span>
+        <span class="stats__percent">%</span>
+        <p class="stats__text">Felt more confident and empowered throughout the day after applying GTG scents.</p>
+      </div>
+      <div class="stats__item">
+        <span class="stats__number" data-target="89">0</span>
+        <span class="stats__percent">%</span>
+        <p class="stats__text">Experienced a lasting scent that stayed fresh for over 12 hours without reapplication.</p>
+      </div>
+      <div class="stats__item">
+        <span class="stats__number" data-target="90">0</span>
+        <span class="stats__percent">%</span>
+        <p class="stats__text">Would recommend GTG Perfumes to friends and family based on quality and value.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ COMPARISON TABLE ============ -->
+  <section class="comparison" id="comparison">
+    <div class="comparison__inner container">
+      <h2 class="comparison__title">Why GTG is the #1 Choice</h2>
+      <div class="comparison__table-wrapper">
+        <table class="comparison__table">
+          <thead>
+            <tr>
+              <th class="comparison__th-quality">Qualities</th>
+              <th class="comparison__th-gtg">
+                <img src="https://images.unsplash.com/photo-1541643600914-78b084683601?w=80&q=80" alt="GTG" class="comparison__brand-img">
+                <span>GTG</span>
+              </th>
+              <th>
+                <img src="https://images.unsplash.com/photo-1587017539504-67cfbddac569?w=80&q=80" alt="Arose" class="comparison__brand-img">
+                <span>Arose</span>
+              </th>
+              <th>
+                <img src="https://images.unsplash.com/photo-1588405748880-12d1d2a59f75?w=80&q=80" alt="Bella" class="comparison__brand-img">
+                <span>Bella</span>
+              </th>
+              <th>
+                <img src="https://images.unsplash.com/photo-1592914610354-fd354ea45e48?w=80&q=80" alt="Daisies" class="comparison__brand-img">
+                <span>Daisies</span>
+              </th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Potency Concentration</td>
+              <td class="comparison__td-gtg"><strong>10x</strong></td>
+              <td>1x</td>
+              <td>1x</td>
+              <td>1x</td>
+            </tr>
+            <tr>
+              <td>Longevity</td>
+              <td class="comparison__td-gtg"><svg class="table-check" width="22" height="22" viewBox="0 0 22 22"><circle cx="11" cy="11" r="11" fill="#2D6A4F"/><path d="M6 11l4 4 6-6" stroke="#fff" stroke-width="2" fill="none"/></svg></td>
+              <td><svg class="table-cross" width="22" height="22" viewBox="0 0 22 22"><circle cx="11" cy="11" r="11" fill="#e0e0e0"/><path d="M7 7l8 8M15 7l-8 8" stroke="#999" stroke-width="2"/></svg></td>
+              <td><svg class="table-cross" width="22" height="22" viewBox="0 0 22 22"><circle cx="11" cy="11" r="11" fill="#e0e0e0"/><path d="M7 7l8 8M15 7l-8 8" stroke="#999" stroke-width="2"/></svg></td>
+              <td><svg class="table-cross" width="22" height="22" viewBox="0 0 22 22"><circle cx="11" cy="11" r="11" fill="#e0e0e0"/><path d="M7 7l8 8M15 7l-8 8" stroke="#999" stroke-width="2"/></svg></td>
+            </tr>
+            <tr>
+              <td>Sillage</td>
+              <td class="comparison__td-gtg"><svg class="table-check" width="22" height="22" viewBox="0 0 22 22"><circle cx="11" cy="11" r="11" fill="#2D6A4F"/><path d="M6 11l4 4 6-6" stroke="#fff" stroke-width="2" fill="none"/></svg></td>
+              <td><svg class="table-cross" width="22" height="22" viewBox="0 0 22 22"><circle cx="11" cy="11" r="11" fill="#e0e0e0"/><path d="M7 7l8 8M15 7l-8 8" stroke="#999" stroke-width="2"/></svg></td>
+              <td><svg class="table-cross" width="22" height="22" viewBox="0 0 22 22"><circle cx="11" cy="11" r="11" fill="#e0e0e0"/><path d="M7 7l8 8M15 7l-8 8" stroke="#999" stroke-width="2"/></svg></td>
+              <td><svg class="table-cross" width="22" height="22" viewBox="0 0 22 22"><circle cx="11" cy="11" r="11" fill="#e0e0e0"/><path d="M7 7l8 8M15 7l-8 8" stroke="#999" stroke-width="2"/></svg></td>
+            </tr>
+            <tr>
+              <td>Bottle Design Score</td>
+              <td class="comparison__td-gtg"><svg class="table-check" width="22" height="22" viewBox="0 0 22 22"><circle cx="11" cy="11" r="11" fill="#2D6A4F"/><path d="M6 11l4 4 6-6" stroke="#fff" stroke-width="2" fill="none"/></svg></td>
+              <td><svg class="table-cross" width="22" height="22" viewBox="0 0 22 22"><circle cx="11" cy="11" r="11" fill="#e0e0e0"/><path d="M7 7l8 8M15 7l-8 8" stroke="#999" stroke-width="2"/></svg></td>
+              <td><svg class="table-check" width="22" height="22" viewBox="0 0 22 22"><circle cx="11" cy="11" r="11" fill="#2D6A4F"/><path d="M6 11l4 4 6-6" stroke="#fff" stroke-width="2" fill="none"/></svg></td>
+              <td><svg class="table-cross" width="22" height="22" viewBox="0 0 22 22"><circle cx="11" cy="11" r="11" fill="#e0e0e0"/><path d="M7 7l8 8M15 7l-8 8" stroke="#999" stroke-width="2"/></svg></td>
+            </tr>
+            <tr>
+              <td>Blend and Harmony</td>
+              <td class="comparison__td-gtg"><svg class="table-check" width="22" height="22" viewBox="0 0 22 22"><circle cx="11" cy="11" r="11" fill="#2D6A4F"/><path d="M6 11l4 4 6-6" stroke="#fff" stroke-width="2" fill="none"/></svg></td>
+              <td><svg class="table-cross" width="22" height="22" viewBox="0 0 22 22"><circle cx="11" cy="11" r="11" fill="#e0e0e0"/><path d="M7 7l8 8M15 7l-8 8" stroke="#999" stroke-width="2"/></svg></td>
+              <td><svg class="table-cross" width="22" height="22" viewBox="0 0 22 22"><circle cx="11" cy="11" r="11" fill="#e0e0e0"/><path d="M7 7l8 8M15 7l-8 8" stroke="#999" stroke-width="2"/></svg></td>
+              <td><svg class="table-cross" width="22" height="22" viewBox="0 0 22 22"><circle cx="11" cy="11" r="11" fill="#e0e0e0"/><path d="M7 7l8 8M15 7l-8 8" stroke="#999" stroke-width="2"/></svg></td>
+            </tr>
+            <tr>
+              <td>Ingredient Transparency</td>
+              <td class="comparison__td-gtg"><svg class="table-check" width="22" height="22" viewBox="0 0 22 22"><circle cx="11" cy="11" r="11" fill="#2D6A4F"/><path d="M6 11l4 4 6-6" stroke="#fff" stroke-width="2" fill="none"/></svg></td>
+              <td><svg class="table-cross" width="22" height="22" viewBox="0 0 22 22"><circle cx="11" cy="11" r="11" fill="#e0e0e0"/><path d="M7 7l8 8M15 7l-8 8" stroke="#999" stroke-width="2"/></svg></td>
+              <td><svg class="table-cross" width="22" height="22" viewBox="0 0 22 22"><circle cx="11" cy="11" r="11" fill="#e0e0e0"/><path d="M7 7l8 8M15 7l-8 8" stroke="#999" stroke-width="2"/></svg></td>
+              <td><svg class="table-check" width="22" height="22" viewBox="0 0 22 22"><circle cx="11" cy="11" r="11" fill="#2D6A4F"/><path d="M6 11l4 4 6-6" stroke="#fff" stroke-width="2" fill="none"/></svg></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <a href="#" class="btn btn--primary comparison__cta">Try It Risk-Free</a>
+    </div>
+  </section>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer" id="footer">
+    <div class="footer__inner container">
+      <div class="footer__col footer__col--logo">
+        <a href="#" class="footer__logo">GTG</a>
+      </div>
+      <div class="footer__col">
+        <ul class="footer__links">
+          <li><a href="#">Home</a></li>
+          <li><a href="#">Shop</a></li>
+          <li><a href="#">Fragrances</a></li>
+        </ul>
+      </div>
+      <div class="footer__col">
+        <ul class="footer__links">
+          <li><a href="#">About Us</a></li>
+          <li><a href="#">Blog</a></li>
+          <li><a href="#">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer__col">
+        <ul class="footer__social">
+          <li><a href="#" aria-label="Facebook"><svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a></li>
+          <li><a href="#" aria-label="Instagram"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><circle cx="12" cy="12" r="5"/><circle cx="17.5" cy="6.5" r="1.5" fill="currentColor" stroke="none"/></svg></a></li>
+          <li><a href="#" aria-label="X (Twitter)"><svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a></li>
+        </ul>
+      </div>
+      <div class="footer__col footer__col--newsletter">
+        <p class="footer__newsletter-text">Join our newsletter to stay up to date on features and releases.</p>
+        <form class="footer__newsletter-form" id="newsletterForm">
+          <input type="email" placeholder="Enter your email" class="footer__newsletter-input" required>
+          <button type="submit" class="btn btn--subscribe">Subscribe</button>
+        </form>
+      </div>
+    </div>
+    <div class="footer__bottom container">
+      <a href="#" class="footer__privacy">Privacy Policy</a>
+      <p class="footer__copyright">&copy; 2024 GTG Perfumes. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
